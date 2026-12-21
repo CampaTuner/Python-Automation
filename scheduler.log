@@ -1,0 +1,46 @@
+2026-12-19 17:34:06,614 - INFO - Starting main.py execution...
+2026-12-19 17:34:13,599 - INFO - main.py executed successfully.
+2026-12-19 17:34:13,599 - INFO - SUCCESS: 10000 records loaded into customers
+SUCCESS: 10000 records loaded into products
+SUCCESS: 10000 records loaded into orders
+SUCCESS: 10000 records loaded into order_items
+
+######## DATA LOADED SUCCESSFULLY ########
+Duplicate rows removed: 0
+Duplicate rows removed: 0
+Duplicate rows removed: 0
+Duplicate rows removed: 0
+All configured validation checks passed.
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\customers.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\products.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\orders.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\order_items.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\order_lines.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\revenue_by_category.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\monthly_revenue.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\top_products.csv
+ETL pipeline completed successfully.
+
+2026-12-19 17:36:04,939 - INFO - Starting main.py execution...
+2026-12-19 17:36:11,607 - INFO - main.py executed successfully.
+2026-12-19 17:36:11,608 - INFO - SUCCESS: 10000 records loaded into customers
+SUCCESS: 10000 records loaded into products
+SUCCESS: 10000 records loaded into orders
+SUCCESS: 10000 records loaded into order_items
+
+######## DATA LOADED SUCCESSFULLY ########
+Duplicate rows removed: 0
+Duplicate rows removed: 0
+Duplicate rows removed: 0
+Duplicate rows removed: 0
+All configured validation checks passed.
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\customers.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\products.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\orders.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\order_items.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\order_lines.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\revenue_by_category.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\monthly_revenue.csv
+Exported: C:\Users\test\Downloads\Customer_Sales_Analytics_Project\Customer_Sales_Analytics\data\processed\top_products.csv
+ETL pipeline completed successfully.
+

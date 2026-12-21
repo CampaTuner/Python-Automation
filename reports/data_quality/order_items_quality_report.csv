@@ -1,0 +1,6 @@
+column,data_type,missing_count,missing_percent,unique_count
+order_item_id,Int64,0,0.0,10284
+order_id,Int64,0,0.0,6436
+product_id,Int64,0,0.0,6342
+quantity,Int64,0,0.0,10
+unit_price,Float64,0,0.0,6333

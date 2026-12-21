@@ -1,0 +1,8 @@
+column,data_type,missing_count,missing_percent,unique_count
+customer_id,Int64,0,0.0,10035
+customer_name,string,0,0.0,273
+email,string,0,0.0,10035
+city,string,0,0.0,16
+state,string,0,0.0,14
+postal_code,string,0,0.0,7183
+registration_date,datetime64[s],0,0.0,2088

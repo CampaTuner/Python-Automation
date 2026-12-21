@@ -1,0 +1,6 @@
+column,data_type,missing_count,missing_percent,unique_count
+order_id,Int64,0,0.0,10107
+customer_id,Int64,0,0.0,6399
+order_date,datetime64[s],0,0.0,1080
+order_status,string,0,0.0,5
+payment_method,string,0,0.0,7
